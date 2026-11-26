@@ -101,7 +101,7 @@ export const caseStudies: CaseStudy[] = [
       { label: "Industry", value: "Consumer, EdTech" },
       { label: "Platform", value: "iOS, Android" },
     ],
-    banner: img("lexfall", "banner", "The Lexfall website: expand your vocabulary beyond average"),
+    banner: img("lexfall", "banner", "The Lexfall website: for when good English isn't enough"),
     bodyHtml:
       "<h3>The problem</h3><p>Vocabulary apps stop at the basics. Advanced speakers, and professionals such as nurses and doctors working in English abroad, need the rare, exact words of their own field, in a habit that fits a busy day.</p>" +
       "<h3>What I did</h3><ul>" +
