@@ -91,7 +91,7 @@ export const caseStudies: CaseStudy[] = [
     title: "Lexfall",
     row: { shot: "/portfolio/projects/lexfall/wide.jpg", bg: "/portfolio/projects/lexfall/banner.jpg" },
     result: "Paying subscribers in month one",
-    subtitle: "Short daily lessons for advanced English",
+    subtitle: "Advanced English for your exam, your licence and your work",
     description: [
       "Lexfall is a daily lesson path for advanced English (C1-C2). Short lessons teach the words that matter for your work, your exam or everyday life, on a path built for your level and your field (healthcare, law, business) or exam (IELTS, OET, TOEFL and more), then smart reviews make them stick. Designed, built and launched solo in 2026, with paying subscribers in its first month.",
     ],

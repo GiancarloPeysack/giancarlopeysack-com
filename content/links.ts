@@ -44,7 +44,7 @@ export const linksContent = {
       slug: "lexfall",
       site: linksUrls.lexfall,
       image: "/portfolio/projects/lexfall/links-card-2026-11.jpg",
-      note: "Short daily lessons for advanced English. A path built for your field or exam, from your level up to Expert.",
+      note: "Advanced English for your exam, your licence and your work. One short lesson a day, 20,000+ C1 to C2 words. iPhone and Android.",
     },
     { slug: "zharo", site: linksUrls.zharo },
     { slug: "marketopsiq", site: linksUrls.marketops },
