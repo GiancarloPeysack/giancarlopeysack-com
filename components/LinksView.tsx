@@ -73,13 +73,12 @@ export async function LinksView() {
           <p className="mt-10 sm:mt-8">
             I&apos;ve shipped some apps{" "}
             <span className="tile-row align-middle ml-2">
-              <BrandTile href={L.genzi} label="Genzi" tooltip="Genzi · social app for live music & nightlife" bg="#191E31">
-                <Image src="/genzi-icon.png" alt="" width={44} height={44} className="h-full w-full rounded-[11px] sm:rounded-[10px]" />
-              </BrandTile>
               <BrandTile href={L.lexfall} label="Lexfall" tooltip="Lexfall · daily lessons for advanced English" bg="#100E0B">
                 <Image src="/lexfall-icon.png" alt="" width={44} height={44} className="h-full w-full rounded-[11px] sm:rounded-[10px]" />
               </BrandTile>
-              <BrandTile href={L.marketops} label="MarketOpsIQ" tooltip="MarketOpsIQ · AI shelf intel for CPG" bg="#0F1116" fg="#FFFFFF" letter="M" />
+              <BrandTile href={L.genzi} label="Genzi" tooltip="Genzi · social app for live music & nightlife" bg="#191E31">
+                <Image src="/genzi-icon.png" alt="" width={44} height={44} className="h-full w-full rounded-[11px] sm:rounded-[10px]" />
+              </BrandTile>
               <BrandTile href={L.zharo} label="Zharo" tooltip="Zharo · Chrome extension for LinkedIn, in your voice" bg="#0a0a0a">
                 <svg viewBox="0 0 120 120" fill="none" style={{ width: "62%", height: "62%", color: "#fff" }}>
                   <defs>
@@ -94,6 +93,7 @@ export async function LinksView() {
                   </g>
                 </svg>
               </BrandTile>
+              <BrandTile href={L.marketops} label="MarketOpsIQ" tooltip="MarketOpsIQ · AI shelf intel for CPG" bg="#0F1116" fg="#FFFFFF" letter="M" />
             </span>
           </p>
 

@@ -155,7 +155,7 @@ cd ~/Documents/giancarlopeysack.com/site && rm -f .git/index.lock .git/HEAD.lock
 `/links` copy (moved from the old homepage):
 - "Hi, I'm Gianni Peysack [avatar]"
 - "I like writing here [Substack]"
-- "I've shipped some apps [Genzi][Lexfall][MarketOpsIQ][Zharo]"
+- "I've shipped some apps [Lexfall][Genzi][Zharo][MarketOpsIQ]"
 - "I post here [LinkedIn][TikTok][Instagram]"
 - Closing CTAs: pilot MarketOpsIQ / sponsor a video / say hi / evaluating me for a PM role (links to `/`)
 
