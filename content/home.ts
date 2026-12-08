@@ -59,9 +59,9 @@ export const homeContent = {
     },
     /** Marks of the products Gianni built, in the logo ticker; `fit` is the image's object-fit */
     logos: [
-      { src: "/portfolio/logos/marketopsiq.png", fit: "contain", width: 101 },
-      { src: "/portfolio/logos/genzi.png", fit: "contain", width: 101 },
       { src: "/portfolio/logos/lexfall.png", fit: "contain", width: 101 },
+      { src: "/portfolio/logos/genzi.png", fit: "contain", width: 101 },
+      { src: "/portfolio/logos/marketopsiq.png", fit: "contain", width: 101 },
       { src: "/portfolio/logos/zharo.png", fit: "contain", width: 102 },
       { src: "/portfolio/logos/campusmart.png", fit: "contain", width: 102 },
     ] as { src: string; fit: "cover" | "contain"; width: number }[],

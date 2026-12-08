@@ -46,9 +46,9 @@ export const linksContent = {
       image: "/portfolio/projects/lexfall/links-card-2026-11.jpg",
       note: "Short daily lessons for advanced English. A path built for your field or exam, from your level up to Expert.",
     },
+    { slug: "genzi", site: linksUrls.genzi },
     { slug: "zharo", site: linksUrls.zharo },
     { slug: "marketopsiq", site: linksUrls.marketops },
-    { slug: "genzi", site: linksUrls.genzi },
     { slug: "campusmart", site: "" },
   ] as { slug: string; site: string; image?: string; note?: string }[],
 };
